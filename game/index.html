@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberwing Courier — a sunset mail-plane flight game</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2b1608; }
+  #sky { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { position: fixed; inset: auto 12px 12px 12px; color: #ffe9c9;
+    font: 14px/1.5 Georgia, serif; display: none; }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-label="Emberwing Courier flight game"></canvas>
+<div id="fallback">Emberwing Courier needs JavaScript and a desktop browser.
+  Fly with the arrow keys or A/D and W/S, throttle with Shift/Ctrl, boost with Space,
+  open the route atlas with M.</div>
+<script src="src/data.js"></script>
+<script src="src/world.js"></script>
+<script src="src/plane.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
